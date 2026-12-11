@@ -1,10 +1,10 @@
 # 李冠緯（Kidult）
 
-設計師，果核概念 coreplay Inc. 主辦人。這三個 repo 的名字都是日文。
+設計師，果核概念 coreplay Inc. 主辦人。這三個工具的名字都是日文。
 
 [![Threads](https://img.shields.io/badge/Threads-%40misterkidult.ig-24292f?style=flat-square)](https://www.threads.com/@misterkidult.ig) [![X](https://img.shields.io/badge/X-%40misterkidult-24292f?style=flat-square)](https://x.com/misterkidult) [![果核概念](https://img.shields.io/badge/%E6%9E%9C%E6%A0%B8%E6%A6%82%E5%BF%B5-coreplay.com.tw-24292f?style=flat-square)](https://www.coreplay.com.tw/) [![個人站](https://img.shields.io/badge/%E5%80%8B%E4%BA%BA%E7%AB%99-misterkidult.tw-24292f?style=flat-square)](https://misterkidult.tw/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-misterkidult-24292f?style=flat-square)](https://www.linkedin.com/in/misterkidult)
 
-### [Tomodachi](https://github.com/misterkidult/tomodachi-core)　ともだち｜友達
+### [Tomodachi](https://github.com/misterkidult/agent-kit/tree/main/tomodachi)　ともだち｜友達
 
 名詞。朋友。<br>
 在這裡：只服務一位使用者的本機背景 agent，計時器一到就叫醒工作。<br>
@@ -20,7 +20,7 @@ Status: 2 events, 0 active timers,
 MVP example: PASS
 ```
 
-### [Nakama](https://github.com/misterkidult/nakama)　なかま｜仲間
+### [Nakama](https://github.com/misterkidult/agent-kit/tree/main/nakama)　なかま｜仲間
 
 名詞。同伴、夥伴。<br>
 在這裡：管理者與船員的分工協定，管理者定完成條件，船員做完附證據交還。<br>
@@ -33,7 +33,7 @@ Nakama：1 張工作單，格式驗證通過。
   ｜交還：manager
 ```
 
-### [Mekiki](https://github.com/misterkidult/mekiki)　めきき｜目利き
+### [Mekiki](https://github.com/misterkidult/agent-kit/tree/main/mekiki)　めきき｜目利き
 
 名詞。識貨的眼力。<br>
 在這裡：把要人判斷的事排成一場短會，散會後答案凍結成記錄。<br>
